@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Maheshwari</h1>
+    <script>
+          let arr=[11,22,"KK"]
+          for(s=0;s<arr.length;s++){
+          console.log(arr[s])
+    }
+    //objects
+    let car={
+        name:"BMW",
+        price:"50 Lakhs",
+        color: "White"
+    }
+    console.log(car.name)
+    console.log(car["color"])
+    let p="price";
+    console.log(car[p]);
+
+
+    //Aob
+
+    let shinchan=[{name:"Himawari",age:2,power:"Shiny"},
+    {name:"Heroshi",age:35,power:"Socks"},
+    {name:"Bowchan",age:5,power:"Nose"}
+]
+console.log(shinchan[0]["name"])
+let maps=shinchan.map((element,index,array)=>{
+     console.log(index);
+     return element.age*2;
+    })
+    console.log(maps)
+   
+    </script>
+</body>
+</html>

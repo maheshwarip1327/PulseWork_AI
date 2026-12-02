@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .frame{
+            height: 600px;
+            width: 100%;
+            background-color: chocolate;
+            overflow: hidden;
+        }
+        .parent{
+            height:100%;
+            width: 500%;
+            /*background-color: greenyellow;*/
+            display: flex;
+        }
+        .banner{
+            height: 100%;
+            width: 20%;
+            /*background-color: beige;*/
+            font-size: 50px;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div class="frame">
+        <div class="parent" id="parent">
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/32162192/pexels-photo-32162192.jpeg" alt="">
+            </div>
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/41078867/pexels-photo-41078867.jpeg" alt="">
+            </div> 
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/34580545/pexels-photo-34580545.jpeg" alt="">
+            </div> 
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/39783800/pexels-photo-39783800.jpeg" alt="">
+            </div> 
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/32162192/pexels-photo-32162192.jpeg" alt="">
+            </div>   
+        </div>
+    </div>
+
+    <script src="./crousel.js"></script>
+</body>
+</html>

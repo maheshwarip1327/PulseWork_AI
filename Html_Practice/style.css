@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height:100%;
+    width : 100%;
+    background-color : red; 
+    /*background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuFDNx_K5JPpfn3mzFjNX0aYmSQ448R1SdwskxWW1V3g&s=10");     
+    background-repeat:no-repeat;
+    background-size:cover;*/
+}
+.box{
+    height:500px;
+    width:500px;
+    background-color: chartreuse;
+    text-align: center;
+    padding-top: 150px;
+    margin-top: 70px;
+    margin-left: 500px;
+    border-radius: 30px;
+    border-width : 20px;
+    border-style:double;
+    border-color:blue
+}
+div{
+    height:300px;
+    width: 300px;   /*auto,fit-content,min-content*/
+    background-color: black;
+}
+.author{
+    background-color: blue;
+}
+.parent{
+    height:500px;
+    width:100%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.child{
+    height: 50%;
+    width: 20%;
+    background-color: yellow;
+}
